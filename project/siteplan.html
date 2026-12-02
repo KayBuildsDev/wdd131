@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Site Plan | Rocket Legends</title>
+    <meta
+      name="description"
+      content="Website plan for Rocket Legends, a site for kids about the rockets that carried astronauts into space."
+    />
+    <meta name="author" content="Christian Kay" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Orbitron:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/siteplan.css" />
+    <script src="scripts/siteplan.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <img
+        src="images/rocket_orbit_logo.webp"
+        alt="Rocket Legends logo"
+        width="300"
+        height="200"
+      />
+      <h1>Rocket Legends</h1>
+      <p>Website Planning Document</p>
+    </header>
+
+    <main>
+      <section>
+        <h2>Site Name</h2>
+        <p>
+          <strong>Rocket Legends</strong> — the rockets on this site are the
+          true legends of rocketry because they carried humans into space. The
+          name sums up the whole site in two words.
+        </p>
+
+        <p>
+          Subtitle: <em>The rockets that blasted astronauts into space.</em>
+        </p>
+      </section>
+
+      <section>
+        <h2>Site Purpose</h2>
+        <p>
+          Rocket Legends helps kids interested in rocketry discover more about
+          the incredible rockets that sent humans into the cosmos. It introduces
+          visitors to five of the most influential rockets in history, exploring
+          the technology, achievements, and milestones behind each one.
+        </p>
+
+        <p>Visitors can filter rocket profiles by:</p>
+        <ul>
+          <li>Builder</li>
+          <li>Status (flying or retired)</li>
+          <li>Country of origin</li>
+        </ul>
+
+        <p>Visitors can sort them by characteristics such as:</p>
+        <ul>
+          <li>Height</li>
+          <li>Liftoff thrust (pounds)</li>
+          <li>Payload capacity (tons to low Earth orbit)</li>
+          <li>Number of launches</li>
+        </ul>
+
+        <p>
+          Visitors can also save their favorite rockets for future visits and
+          suggest other rockets they would like to see featured.
+        </p>
+      </section>
+
+      <section>
+        <h2>Scenarios</h2>
+        <ul>
+          <li>
+            <strong>The Curious Explorer:</strong> "I'm interested in rockets
+            and want to learn which rockets have had the biggest impact on space
+            exploration. What were the five most influential rockets in history,
+            and what made each one special?"
+          </li>
+          <li>
+            <strong>The Rocket Power Fan:</strong> "Which rocket was the most
+            powerful ever built? How much thrust did it produce, and how much
+            weight could it carry into orbit?"
+          </li>
+          <li>
+            <strong>The Space History Enthusiast:</strong> "Who built these
+            rockets, when did they first launch, and are any of them still
+            flying today?"
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Color Schema</h2>
+        <div class="swatches">
+          <div class="swatch">
+            <div class="chip navy"></div>
+            <p>
+              <strong>Deep Space Navy</strong> #101D35<br />Header, navigation,
+              footer
+            </p>
+          </div>
+          <div class="swatch">
+            <div class="chip starlight"></div>
+            <p>
+              <strong>Starlight</strong> #E8EEF5<br />Page background and cards
+            </p>
+          </div>
+          <div class="swatch">
+            <div class="chip flame"></div>
+            <p>
+              <strong>Rocket Flame</strong> #FF6B35<br />Buttons and accents,
+              with navy or black text on top
+            </p>
+          </div>
+          <div class="swatch">
+            <div class="chip blue"></div>
+            <p>
+              <strong>Atmosphere Blue</strong> #38BDF8<br />Links on dark
+              backgrounds only (header and footer)
+            </p>
+          </div>
+          <div class="swatch">
+            <div class="chip black"></div>
+            <p>
+              <strong>Black</strong> #000000<br />Body text and links on light
+              backgrounds
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Typography</h2>
+        <div class="font-sample">
+          <p class="orbitron-sample">Rocket Legends</p>
+          <p>
+            <strong>Orbitron</strong> — headings (kept short because the letters
+            are wide)
+          </p>
+        </div>
+        <div class="font-sample">
+          <p class="barlow-sample">
+            The Saturn V carried astronauts to the Moon
+          </p>
+          <p>
+            <strong>Barlow</strong> — body text and links on light backgrounds
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <h2>Wireframes</h2>
+        <div class="wireframes">
+          <figure>
+            <figcaption>Desktop view</figcaption>
+            <img
+              src="images/wireframe_desktop.png"
+              alt="Desktop wireframe of the Rocket Legends home page"
+              width="958"
+              height="1487"
+              loading="lazy"
+            />
+          </figure>
+
+          <figure>
+            <figcaption>Mobile view</figcaption>
+            <img
+              src="images/wireframe_mobile.png"
+              alt="Mobile wireframe of the Rocket Legends home page"
+              width="385"
+              height="1596"
+              loading="lazy"
+            />
+          </figure>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy;<span id="currentyear"></span> Christian Kay | WDD 131</p>
+      <p id="lastModified"></p>
+    </footer>
+  </body>
+</html>

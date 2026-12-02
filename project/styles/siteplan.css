@@ -1,0 +1,123 @@
+:root {
+  --navy: #101d35;
+  --starlight: #e8eef5;
+  --flame: #ff6b35;
+  --atmosphere-blue: #38bdf8;
+  --black: #000000;
+}
+
+/* ----- Page: Starlight background, black text ----- */
+body {
+  margin: 0;
+  background-color: var(--starlight);
+  color: var(--black);
+  font-family: "Barlow", sans-serif;
+}
+
+/* ----- Header and footer: Navy background, Starlight text ----- */
+header,
+footer {
+  background-color: var(--navy);
+  color: var(--starlight);
+  padding: 1rem;
+  text-align: center;
+}
+
+/* ----- Main: limited width, centered ----- */
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+/* ----- Headings: Orbitron ----- */
+h1,
+h2 {
+  font-family: "Orbitron", sans-serif;
+}
+
+/* Rocket Flame accent line under each section heading */
+h2 {
+  border-bottom: 3px solid var(--flame);
+  padding-bottom: 0.25rem;
+}
+
+/* ----- Color swatches ----- */
+.swatches {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1rem;
+}
+
+.swatch {
+  border: 1px solid var(--navy);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.swatch p {
+  margin: 0;
+  padding: 0.5rem;
+}
+
+.chip {
+  height: 60px;
+}
+
+.navy {
+  background-color: var(--navy);
+}
+
+.starlight {
+  background-color: var(--starlight);
+  border-bottom: 1px solid var(--navy);
+}
+
+.flame {
+  background-color: var(--flame);
+}
+
+.blue {
+  background-color: var(--atmosphere-blue);
+}
+
+.black {
+  background-color: var(--black);
+}
+
+/* ----- Typography samples ----- */
+.orbitron-sample {
+  font-family: "Orbitron", sans-serif;
+  font-size: 1.5rem;
+}
+
+.barlow-sample {
+  font-family: "Barlow", sans-serif;
+  font-size: 1.5rem;
+}
+
+/* ----- Wireframe Images ----- */
+.wireframes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1rem;
+}
+.wireframes img {
+  width: 100%;
+  height: auto;
+}
+
+@media (min-width: 600px) {
+  .wireframes {
+    grid-template-columns: 2fr 1fr;
+  }
+}
+
+.wireframes figure {
+  margin: 0;
+}
+
+.wireframes figcaption {
+  text-align: center;
+  margin-top: 0.5rem;
+}
