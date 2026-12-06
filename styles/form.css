@@ -1,0 +1,132 @@
+:root {
+  --primary: #1d3557;
+  --secondary: #457b9d;
+  --accent: #e9c46a;
+  --light: #f1faee;
+  --text: #222;
+  --required: #b00020;
+  --heading-font: "Montserrat", Arial, sans-serif;
+  --body-font: "Open Sans", Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--body-font);
+  color: var(--text);
+  background-color: #e8eef3;
+}
+
+header,
+footer {
+  background-color: var(--primary);
+  color: var(--light);
+  text-align: center;
+  padding: 1rem;
+}
+
+h1 {
+  font-family: var(--heading-font);
+  margin: 0;
+}
+
+main {
+  max-width: 600px;
+  margin: 1.5rem auto;
+  padding: 0 1rem;
+}
+
+/* ----- Form card ----- */
+form {
+  background-color: #fff;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+/* Labels sit on their own line, above their field */
+form > label {
+  display: block;
+  font-weight: 600;
+  margin-top: 1.25rem;
+  margin-bottom: 0.25rem;
+}
+
+/* Fields fill the width so their left edges line up */
+select,
+input[type="date"],
+input[type="text"],
+textarea {
+  display: block;
+  width: 100%;
+  padding: 0.6rem;
+  font-family: inherit;
+  font-size: 1rem;
+  border: 1px solid #767676;
+  border-radius: 4px;
+}
+
+/* Required-field clue */
+.required {
+  color: var(--required);
+}
+
+.required-note {
+  margin-top: 0;
+  font-size: 0.9rem;
+}
+
+/* Checkboxes: one per line so they're easy to scan */
+.features {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.5rem 0.5rem;
+  align-items: center;
+}
+
+.features legend {
+  grid-column: 1 / -1;
+}
+
+/* ----- Rating and Features groups ----- */
+fieldset {
+  margin: 1.25rem 0 0;
+  padding: 0.75rem 1rem;
+  border: 1px solid #767676;
+  border-radius: 4px;
+}
+
+legend {
+  font-weight: 600;
+  padding: 0 0.25rem;
+}
+
+/* Star labels sit beside their buttons, spaced apart for easy tapping */
+.rating label {
+  margin-right: 1rem;
+  font-size: 1.25rem;
+  cursor: pointer;
+}
+
+/* ----- Submit button ----- */
+input[type="submit"] {
+  display: block;
+  width: 100%;
+  margin-top: 1.5rem;
+  padding: 0.8rem;
+  font-family: var(--heading-font);
+  font-size: 1.1rem;
+  color: var(--light);
+  background-color: var(--primary);
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+input[type="submit"]:hover,
+input[type="submit"]:focus {
+  background-color: var(--secondary);
+}
