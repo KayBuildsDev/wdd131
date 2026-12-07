@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rocket Legends | The Rockets That Carried Astronauts to Space</title>
+    <meta name="description"
+        content="Rocket Legends introduces kids to five of the most influential rockets in human spaceflight history, from the R-7 to the Falcon 9.">
+    <meta name="author" content="David Christian Kay">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Orbitron:wght@700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles/rockets.css">
+    <script src="scripts/main.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <a href="index.html" class="brand">
+            <img src="images/rocket_orbit_logo.webp" alt="Rocket Legends logo" width="300" height="200">
+            <span>Rocket Legends</span>
+        </a>
+        <button id="menu" aria-label="Toggle navigation menu" aria-expanded="false"></button>
+        <nav class="navigation">
+            <a href="index.html" class="active" aria-current="page">Home</a>
+            <a href="rockets.html">Rockets</a>
+            <a href="suggest.html">Suggest a Rocket</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <img src="images/rocket_legends_banner.webp" alt="A rocket launching into a starry sky above Earth" width="1200" height="402" fetchpriority="high">
+            <div class="hero-text">
+                <h1>Rocket Legends</h1>
+                <p>The rockets that blasted astronauts into space.</p>
+                <a href="rockets.html" class="button">Explore the Rockets</a>
+            </div>
+        </section>
+
+        <section>
+            <h2>Why These Rockets?</h2>
+            <p>Thousands of rockets have flown, but only a few have carried people into space. Rocket Legends tells the stories
+                of five rockets that changed human spaceflight forever, from the first person in orbit to the first footsteps on
+                the Moon and the first boosters that land and fly again.</p>
+        </section>
+        
+        <section>
+            <h2>Meet the Legends</h2>
+            <div class="featured">
+                <figure>
+                    <img src="images/soyuz.webp" alt="R-7 Soyuz rocket" width="300" height="400" loading="lazy">
+                    <figcaption>R-7 / Soyuz</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/titan_ii.webp" alt="Titan II rocket" width="300" height="400" loading="lazy">
+                    <figcaption>Titan II</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/saturn_v.webp" alt="Saturn V rocket" width="300" height="400" loading="lazy">
+                    <figcaption>Saturn V</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/space_shuttle.webp" alt="Space Shuttle" width="300" height="400" loading="lazy">
+                    <figcaption>Space Shuttle</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/falcon_9.webp" alt="Falcon 9 rocket" width="300" height="400" loading="lazy">
+                    <figcaption>Falcon 9</figcaption>
+                </figure>
+            </div>
+            <p class="centered"><a href="rockets.html" class="button">See Every Rocket</a></p>
+        </section>
+        
+        <section class="cta">
+            <h2>Know Another Legend?</h2>
+            <p>Is there a rocket you think belongs on this site? Tell us about it, and it might be featured next.</p>
+            <a href="suggest.html" class="button">Suggest a Rocket</a>
+        </section>
+        
+    </main>
+
+    <footer>
+        <p>&copy;<span id="currentyear"></span> David Christian Kay | WDD 131</p>
+        <p id="lastModified"></p>
+        <p><a href="references.html">References</a></p>
+    </footer>
+</body>
+
+</html>

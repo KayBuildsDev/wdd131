@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suggest a Rocket | Rocket Legends</title>
+    <meta name="description" content="Suggest a rocket you would like to see featured on Rocket Legends.">
+    <meta name="author" content="David Christian Kay">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Orbitron:wght@700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles/rockets.css">
+    <script src="scripts/main.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <a href="index.html" class="brand">
+            <img src="images/rocket_orbit_logo.webp" alt="Rocket Legends logo" width="300" height="200">
+            <span>Rocket Legends</span>
+        </a>
+        <button id="menu" aria-label="Toggle navigation menu" aria-expanded="false"></button>
+        <nav class="navigation">
+            <a href="index.html">Home</a>
+            <a href="rockets.html">Rockets</a>
+            <a href="suggest.html" class="active" aria-current="page">Suggest a Rocket</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Suggest a Rocket</h1>
+        <form action="thanks.html" method="get" class="suggest-form">
+            <p class="required-note"><span class="required">*</span> Required field</p>
+
+            <label for="rocketName">Rocket name <span class="required">*</span></label>
+            <input type="text" id="rocketName" name="rocketName" required>
+
+            <label for="country">Country that built it <span class="required">*</span></label>
+            <select id="country" name="country" required>
+                <option value="" disabled selected>Select a country ...</option>
+                <option value="United States">United States</option>
+                <option value="Soviet Union / Russia">Soviet Union / Russia</option>
+                <option value="China">China</option>
+                <option value="Europe">Europe</option>
+                <option value="India">India</option>
+                <option value="Japan">Japan</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <fieldset>
+                <legend>Has it carried astronauts? <span class="required">*</span></legend>
+                <input type="radio" id="crewYes" name="crewed" value="Yes" required>
+                <label for="crewYes">Yes</label>
+                <input type="radio" id="crewNo" name="crewed" value="No">
+                <label for="crewNo">No</label>
+                <input type="radio" id="crewNotSure" name="crewed" value="Not sure">
+                <label for="crewNotSure">Not sure</label>
+            </fieldset>
+
+            <label for="reason">Why should it be a legend? <span class="required">*</span></label>
+            <textarea id="reason" name="reason" rows="5" required></textarea>
+
+            <label for="firstName">Your first name (optional)</label>
+            <input type="text" id="firstName" name="firstName">
+
+            <input type="submit" value="Submit Idea" class="button">
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy;<span id="currentyear"></span> David Christian Kay | WDD 131</p>
+        <p id="lastModified"></p>
+        <p><a href="references.html">References</a></p>
+    </footer>
+</body>
+
+</html>

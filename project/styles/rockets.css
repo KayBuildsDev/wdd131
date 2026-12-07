@@ -1,0 +1,398 @@
+/* ===== Colors and fonts from the site plan ===== */
+:root {
+  --navy: #101d35;
+  --starlight: #e8eef5;
+  --flame: #ff6b35;
+  --atmosphere-blue: #38bdf8;
+  --black: #000000;
+  --heading-font: "Orbitron", sans-serif;
+  --body-font: "Barlow", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--body-font);
+  font-size: 1.1rem;
+  color: var(--black);
+  background-color: var(--starlight);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--heading-font);
+}
+
+/* ===== Header ===== */
+header {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  padding: 0.5rem 1rem;
+  background-color: var(--navy);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  color: var(--starlight);
+  font-family: var(--heading-font);
+  font-size: 1.1rem;
+  text-decoration: none;
+}
+
+.brand img {
+  width: 60px;
+  height: auto;
+}
+
+/* Hamburger button: the icon comes from CSS */
+#menu {
+  font-size: 2rem;
+  color: var(--starlight);
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+#menu::before {
+  content: "☰";
+}
+
+#menu.open::before {
+  content: "✕";
+}
+
+/* ===== Navigation: hidden on phones until the menu is opened ===== */
+.navigation {
+  display: none;
+  grid-column: 1 / -1;
+  flex-direction: column;
+}
+
+.navigation.open {
+  display: flex;
+}
+
+.navigation a {
+  padding: 0.75rem;
+  color: var(--atmosphere-blue);
+  text-decoration: none;
+  text-align: center;
+}
+
+.navigation a:hover,
+.navigation a.active {
+  color: var(--starlight);
+  border-bottom: 3px solid var(--flame);
+}
+
+/* ===== Main ===== */
+main {
+  padding: 0 1rem 1rem;
+}
+
+/* Keep page content a readable width, centered */
+main > * {
+  max-width: 1100px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ===== Section headings ===== */
+h2 {
+    border-bottom: 3px solid var(--flame);
+    padding-bottom: 0.25rem;
+}
+/* The hero ignores the width limit and stretches edge to edge */
+.hero {
+    max-width: none;
+    margin: 0 -1rem;
+}
+
+.hero img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.hero-text {
+    text-align: center;
+    padding: 1rem 0;
+}
+
+.hero-text h1 {
+    margin: 0.5rem 0;
+}
+
+.button {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    font-family: var(--heading-font);
+    color: var(--navy);
+    background-color: var(--flame);
+    border-radius: 4px;
+    text-decoration: none;
+    border: none;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.button:hover,
+.button:focus {
+    color: var(--starlight);
+    background-color: var(--navy);
+}
+
+/* ===== Home page: featured rockets and call to action ===== */
+.featured {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.featured figure {
+    flex: 0 1 160px;
+    margin: 0;
+    text-align: center;
+}
+
+.featured img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    border-radius: 8px;
+
+}
+
+.featured figcaption {
+    margin-top: 0.5rem;
+    font-weight: 600;
+}
+
+.centered,
+.cta {
+    text-align: center;
+}
+
+.cta {
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    padding: 1.5rem;
+    background-color: #fff;
+    border: 1px solid var(--navy);
+    border-radius: 8px;
+}
+
+/* ===== Filter and sort controls ===== */
+.controls {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0.5rem 0.75rem;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    padding: 1rem;
+    background-color: #fff;
+    border: 1px solid var(--navy);
+    border-radius: 8px;
+}
+
+.controls label {
+    font-weight: 600;
+}
+
+.controls select,
+.suggest-form input[type="text"],
+.suggest-form select,
+.suggest-form textarea {
+    padding: 0.5rem;
+    font-family: inherit;
+    font-size: 1rem;
+    border: 1px solid #767676;
+    border-radius: 4px;
+    
+}
+
+#showFavorites {
+    grid-column: 1 / -1;
+    padding: 0.6rem 1rem;
+    font-family: var(--heading-font);
+    font-size: 0.95rem;
+    color: var(--navy);
+    background-color: var(--flame);
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+#showFavorites[aria-pressed="true"] {
+    color: var(--starlight);
+    background-color: var(--navy);
+}
+
+/* ===== Rocket cards ===== */
+.rocket-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1.25rem;
+}
+
+.rocket-card {
+  background-color: #fff;
+  border: 1px solid var(--navy);
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+/* Every image gets the same frame, then is cropped to fill it */
+.rocket-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+/* The Soyuz photo is very tall, so keep the top (the nose) in the frame */
+img[src*="soyuz"] {
+  object-position: top;
+}
+
+.rocket-card h3 {
+  margin: 0.75rem 0 0.25rem;
+}
+
+.status {
+  display: inline-block;
+  margin: 0;
+  padding: 0.15rem 0.6rem;
+  border-radius: 1rem;
+  background-color: var(--flame);
+  color: var(--navy);
+  font-weight: 600;
+}
+
+/* Status on the left, favorite star on the right */
+.card-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.fav-button {
+  font-size: 1.75rem;
+  line-height: 1;
+  color: var(--navy);
+  background: none;
+  border: none;
+  padding: 0.25rem;
+  cursor: pointer;
+}
+
+.rocket-stats {
+  list-style: none;
+  padding: 0;
+}
+
+.rocket-stats li {
+  padding: 0.25rem 0;
+  border-bottom: 1px solid var(--starlight);
+}
+
+.note {
+  font-size: 0.95rem;
+  font-style: italic;
+}
+
+/* ===== Footer ===== */
+footer {
+  padding: 1rem;
+  text-align: center;
+  color: var(--starlight);
+  background-color: var(--navy);
+}
+
+footer a {
+  color: var(--atmosphere-blue);
+}
+
+/* ===== Suggest a Rocket form ===== */
+.suggest-form {
+    max-width: 600px;
+    padding: 1.5rem;
+    background-color: #fff;
+    border: 1px solid var(--navy);
+    border-radius: 8px;
+}
+
+.suggest-form > label {
+    display: block;
+    margin-top: 1.25rem;
+    margin-bottom: 0.25rem;
+    font-weight: 600;
+}
+
+.suggest-form input[type="text"],
+.suggest-form select,
+.suggest-form textarea {
+    display: block;
+    width: 100%;
+}
+
+.suggest-form fieldset {
+    margin-top: 1.25rem;
+    border: 1px solid #767676;
+    border-radius: 4px;
+}
+
+.suggest-form legend {
+    font-weight: 600;
+}
+
+.suggest-form fieldset label {
+    margin-right: 1rem;
+}
+
+.suggest-form .button {
+    display: block;
+    width: 100%;
+    margin-top: 1.5rem;
+}
+
+.required {
+    color: #b00020;
+}
+
+.required-note {
+    margin-top: 0;
+}
+
+/* ===== Larger screens ===== */
+@media (min-width: 700px) {
+  #menu {
+    display: none;
+  }
+
+  .navigation {
+    display: flex;
+    grid-column: auto;
+    flex-direction: row;
+    gap: 1rem;
+  }
+
+  .controls {
+    grid-template-columns: repeat(3, auto 1fr) auto;
+  }
+
+  #showFavorites {
+    grid-column: auto;
+  }
+}

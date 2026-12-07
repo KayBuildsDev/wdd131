@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rockets | Rocket Legends</title>
+    <meta name="description"
+        content="Explore, filter, sort, and save your favorite legendary rockets, from the R-7 to the Falcon 9.">
+    <meta name="author" content="David Christian Kay">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Orbitron:wght@700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles/rockets.css">
+    <script src="scripts/main.js" defer></script>
+    <script src="scripts/rockets.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <a href="index.html" class="brand">
+            <img src="images/rocket_orbit_logo.webp" alt="Rocket Legends logo" width="300" height="200">
+            <span>Rocket Legends</span>
+        </a>
+        <button id="menu" aria-label="Toggle navigation menu" aria-expanded="false"></button>
+        <nav class="navigation">
+            <a href="index.html">Home</a>
+            <a href="rockets.html" class="active" aria-current="page">Rockets</a>
+            <a href="suggest.html">Suggest a Rocket</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Explore Legendary Rockets</h1>
+        <div class="controls">
+            <label for="statusFilter">Status</label>
+            <select id="statusFilter">
+                <option value="all">All</option>
+                <option value="Flying">Flying</option>
+                <option value="Retired">Retired</option>
+                <option value="Development">In development</option>
+            </select>
+
+            <label for="countryFilter">Country</label>
+            <select id="countryFilter">
+                <option value="all">All</option>
+                <option value="United States">United States</option>
+                <option value="Soviet Union / Russia">Soviet Union / Russia</option>
+                <option value="China">China</option>
+            </select>
+
+            <label for="sortBy">Sort by</label>
+            <select id="sortBy">
+                <option value="default">Default order</option>
+                <option value="height">Height</option>
+                <option value="thrust">Liftoff thrust</option>
+                <option value="payloadLEO">Payload to orbit</option>
+                <option value="launches">Number of launches</option>
+            </select>
+            <button id="showFavorites" type="button" aria-pressed="false">★ Show favorites</button>
+        </div>
+        <section>
+            <h2>Rocket Legends</h2>
+            <div id="legendary" class="rocket-grid"></div>
+        </section>
+
+        <section>
+            <h2>Honorable Mentions</h2>
+            <div id="honorable" class="rocket-grid"></div>
+        </section>
+
+        <section>
+            <h2>Rising Legends</h2>
+            <p>These rockets are promising, but their stories are still being written.</p>
+            <div id="rising" class="rocket-grid"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy;<span id="currentyear"></span> David Christian Kay | WDD 131</p>
+        <p id="lastModified"></p>
+        <p><a href="references.html">References</a></p>
+    </footer>
+</body>
+
+</html>

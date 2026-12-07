@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thank You | Rocket Legends</title>
+    <meta name="description" content="Thank you for suggesting a rocket to Rocket Legends.">
+    <meta name="author" content="David Christian Kay">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Orbitron:wght@700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles/rockets.css">
+    <script src="scripts/main.js" defer></script>
+    <script src="scripts/thanks.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <a href="index.html" class="brand">
+            <img src="images/rocket_orbit_logo.webp" alt="Rocket Legends logo" width="300" height="200">
+            <span>Rocket Legends</span>
+        </a>
+        <button id="menu" aria-label="Toggle navigation menu" aria-expanded="false"></button>
+        <nav class="navigation">
+            <a href="index.html">Home</a>
+            <a href="rockets.html">Rockets</a>
+            <a href="suggest.html">Suggest a Rocket</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Thank You!</h1>
+        <div class="cta">
+            <p id="thanksMessage">Your rocket idea has been sent.</p>
+            <p id="suggestionCount"></p>
+            <a href="rockets.html" class="button">Back to the Rockets</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy;<span id="currentyear"></span> David Christian Kay | WDD 131</p>
+        <p id="lastModified"></p>
+        <p><a href="references.html">References</a></p>
+    </footer>
+</body>
+
+</html>
